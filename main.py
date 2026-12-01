@@ -12,8 +12,8 @@ import os
 
 TEXT = (
     "Electric kettle, 2026: the Alvarez family boiled water in it "
-    "at 6:40 each morning, poured it over dark coffee grounds, and "
-    "drank the result standing, because the chairs were already "
+    "at 6:40 every morning, poured it over dark coffee grounds, and "
+    "drank it standing, because the chairs were already "
     "full of laundry."
 )
 
